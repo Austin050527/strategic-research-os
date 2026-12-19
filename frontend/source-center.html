@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>信息源与研究证据 · Strategic Research OS</title>
+<link rel="stylesheet" href="/styles/source-center.css">
+<script src="/js/source_center.js" defer></script>
+</head>
+<body>
+<div class="layout">
+  <header><a href="/">← Strategic Research OS</a><span id="schedule-state"></span></header>
+  <main>
+    <h1>信息源与研究证据</h1>
+    <p class="intro">从研究问题出发找资料，核对论点和原文，再决定是否更新证据图谱。</p>
+    <div id="metrics" class="metrics"></div>
+    <div id="feedback" role="status" aria-live="polite"></div>
+    <nav aria-label="工作台视图">
+      <button data-view="coverage" aria-pressed="true">研究缺口</button>
+      <button data-view="sources" aria-pressed="false">信源与运行</button>
+      <button data-view="library" aria-pressed="false">资料版本库</button>
+      <button data-view="reviews" aria-pressed="false">待审证据与 HLG</button>
+      <button class="secondary" id="refresh">刷新</button>
+    </nav>
+    <section id="panel" aria-label="工作区"></section>
+  </main>
+</div>
+<dialog id="detail"><div id="detail-body"></div></dialog>
+</body>
+</html>

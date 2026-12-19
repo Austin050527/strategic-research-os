@@ -1,0 +1,17 @@
+services:
+  sros:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${SROS_BIND_ADDRESS:-127.0.0.1}:${SROS_PORT:-7860}:7860"
+    environment:
+      SROS_ACCESS_CODE: "${SROS_ACCESS_CODE:?Set a team access code}"
+      SROS_SOURCE_SCHEDULER: "${SROS_SOURCE_SCHEDULER:-0}"
+      SROS_SOURCE_AI: "${SROS_SOURCE_AI:-0}"
+      SROS_SOURCE_USER_AGENT: "${SROS_SOURCE_USER_AGENT:-StrategicResearchOS/1.0}"
+      LLM_API_KEY: "${LLM_API_KEY:-}"
+      LLM_API_BASE: "${LLM_API_BASE:-https://api.deepseek.com/v1}"
+      LLM_MODEL_LIGHT: "${LLM_MODEL_LIGHT:-deepseek-chat}"
+      LLM_DAILY_CALL_LIMIT: "${LLM_DAILY_CALL_LIMIT:-100}"
+    volumes:
+      - "${SROS_DATA_DIRECTORY:-./data}:/data"

@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: strategic-research-os-v4
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/v4/health
+    disk:
+      name: sros-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: SROS_CLOUD_MODE
+        value: "1"
+      - key: SROS_DB_PATH
+        value: /data/sros_v4.db
+      - key: LLM_API_BASE
+        value: https://api.deepseek.com/v1
+      - key: LLM_MODEL_HEAVY
+        value: deepseek-chat
+      - key: LLM_MODEL_LIGHT
+        value: deepseek-chat
+      - key: LLM_DAILY_CALL_LIMIT
+        value: "300"
+      - key: LLM_API_KEY
+        sync: false
+      - key: SROS_ACCESS_CODE
+        sync: false
+      - key: FEISHU_WEBHOOK_URL
+        sync: false

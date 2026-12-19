@@ -1,0 +1,1453 @@
+[
+  {
+    "id": "A01",
+    "name": "NBER：创新、生产率与创业研究",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://www.nber.org/papers",
+    "original_url": "https://www.nber.org/programs-projects/programs-working-groups/productivity-innovation-and-entrepreneurship",
+    "region": "全球/美国",
+    "cron": "0 9 * * 2",
+    "core": true,
+    "hosts": [
+      "www.nber.org",
+      "nber.org"
+    ],
+    "path_prefix": "/papers/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A02",
+    "name": "MIT Shaping the Future of Work",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://shapingwork.mit.edu/research/",
+    "original_url": "https://shapingwork.mit.edu/research/",
+    "region": "美国",
+    "cron": "0 9 * * 2",
+    "core": true,
+    "hosts": [
+      "shapingwork.mit.edu",
+      "www.shapingwork.mit.edu"
+    ],
+    "path_prefix": "/research/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A03",
+    "name": "Stanford Digital Economy Lab",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://digitaleconomy.stanford.edu/",
+    "original_url": "https://digitaleconomy.stanford.edu/",
+    "region": "美国",
+    "cron": "0 9 * * 2",
+    "core": true,
+    "hosts": [
+      "digitaleconomy.stanford.edu",
+      "www.digitaleconomy.stanford.edu"
+    ],
+    "path_prefix": "/publication/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A04",
+    "name": "Stanford HAI AI Index",
+    "group": "academic",
+    "kind": "url",
+    "url": "https://hai.stanford.edu/ai-index",
+    "original_url": "https://hai.stanford.edu/ai-index",
+    "region": "全球",
+    "cron": "0 9 * * 2",
+    "core": false,
+    "hosts": [
+      "hai.stanford.edu",
+      "www.hai.stanford.edu"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A05",
+    "name": "Harvard Business School AI Institute（原D³）",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://aiinstitute.hbs.edu/",
+    "original_url": "https://aiinstitute.hbs.edu/",
+    "region": "美国",
+    "cron": "0 9 * * 2",
+    "core": false,
+    "hosts": [
+      "aiinstitute.hbs.edu",
+      "www.aiinstitute.hbs.edu"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A06",
+    "name": "David J. Teece 原作者出版目录",
+    "group": "classic",
+    "kind": "manual",
+    "url": "https://www.davidjteece.com/publications",
+    "original_url": "https://www.davidjteece.com/publications",
+    "region": "理论",
+    "cron": "",
+    "core": true,
+    "hosts": [
+      "www.davidjteece.com",
+      "davidjteece.com"
+    ],
+    "path_prefix": "/publications/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A07",
+    "name": "Robert G. Cooper 原作者文章目录",
+    "group": "classic",
+    "kind": "manual",
+    "url": "https://www.bobcooper.ca/articles",
+    "original_url": "https://www.bobcooper.ca/articles",
+    "region": "理论",
+    "cron": "",
+    "core": true,
+    "hosts": [
+      "www.bobcooper.ca",
+      "bobcooper.ca"
+    ],
+    "path_prefix": "/articles",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A08",
+    "name": "清华大学智能产业研究院 AIR",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://air.tsinghua.edu.cn/",
+    "original_url": "https://air.tsinghua.edu.cn/",
+    "region": "中国",
+    "cron": "0 9 * * 2",
+    "core": false,
+    "hosts": [
+      "air.tsinghua.edu.cn",
+      "www.air.tsinghua.edu.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A09",
+    "name": "复旦发展研究院 FDDI",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://fddi.fudan.edu.cn/",
+    "original_url": "https://fddi.fudan.edu.cn/",
+    "region": "中国",
+    "cron": "0 9 * * 2",
+    "core": false,
+    "hosts": [
+      "fddi.fudan.edu.cn",
+      "www.fddi.fudan.edu.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A10",
+    "name": "中国信通院权威发布",
+    "group": "standards",
+    "kind": "listing",
+    "url": "https://www.caict.ac.cn/kxyj/qwfb/",
+    "original_url": "https://www.caict.ac.cn/kxyj/qwfb/",
+    "region": "中国",
+    "cron": "0 9 * * 3",
+    "core": false,
+    "hosts": [
+      "www.caict.ac.cn",
+      "caict.ac.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A11",
+    "name": "北京大学国发院：CCER讨论稿与研究",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://nsd.pku.edu.cn/",
+    "original_url": "https://nsd.pku.edu.cn/",
+    "region": "中国",
+    "cron": "0 9 * * 2",
+    "core": true,
+    "hosts": [
+      "nsd.pku.edu.cn",
+      "www.nsd.pku.edu.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "A12",
+    "name": "清华经管：教师研究与学术活动",
+    "group": "academic",
+    "kind": "listing",
+    "url": "https://www.sem.tsinghua.edu.cn/",
+    "original_url": "https://www.sem.tsinghua.edu.cn/",
+    "region": "中国",
+    "cron": "0 9 * * 2",
+    "core": false,
+    "hosts": [
+      "www.sem.tsinghua.edu.cn",
+      "sem.tsinghua.edu.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F01",
+    "name": "Sequoia：AI资本与价值链专题",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://sequoiacap.com/articles/",
+    "original_url": "https://sequoiacap.com/ai-600b",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": true,
+    "hosts": [
+      "sequoiacap.com",
+      "www.sequoiacap.com"
+    ],
+    "path_prefix": "/article/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F02",
+    "name": "a16z：AI/Enterprise",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://a16z.com/ai/",
+    "original_url": "https://a16z.com/ai/",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": true,
+    "hosts": [
+      "a16z.com",
+      "www.a16z.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F03",
+    "name": "Bessemer：Atlas",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://www.bvp.com/atlas",
+    "original_url": "https://www.bvp.com/atlas",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "www.bvp.com",
+      "bvp.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F04",
+    "name": "Menlo：Perspective",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://menlovc.com/perspective/",
+    "original_url": "https://menlovc.com/perspective/",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "menlovc.com",
+      "www.menlovc.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F05",
+    "name": "Foundation Capital：Ideas",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://foundationcapital.com/ideas",
+    "original_url": "https://foundationcapital.com/ideas",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "foundationcapital.com",
+      "www.foundationcapital.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F06",
+    "name": "General Catalyst：Stories/Transformations",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://www.generalcatalyst.com/stories",
+    "original_url": "https://www.generalcatalyst.com/stories",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "www.generalcatalyst.com",
+      "generalcatalyst.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F07",
+    "name": "Oaktree：Howard Marks备忘录",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://www.oaktreecapital.com/insights",
+    "original_url": "https://www.oaktreecapital.com/insights",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "www.oaktreecapital.com",
+      "oaktreecapital.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F08",
+    "name": "AI Fund：Build With Us",
+    "group": "investment",
+    "kind": "manual",
+    "url": "https://aifund.ai/build-with-us/",
+    "original_url": "https://aifund.ai/build-with-us/",
+    "region": "海外共创平台",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "aifund.ai",
+      "www.aifund.ai"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F09",
+    "name": "Y Combinator：Requests for Startups",
+    "group": "startup",
+    "kind": "listing",
+    "url": "https://www.ycombinator.com/library",
+    "original_url": "https://www.ycombinator.com/rfs",
+    "region": "海外加速器",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "www.ycombinator.com",
+      "ycombinator.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F10",
+    "name": "红杉中国 HongShan：观点与the prompt",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://www.hongshan.com/",
+    "original_url": "https://www.hongshan.com/",
+    "region": "中国基金",
+    "cron": "0 9 * * 1,4",
+    "core": true,
+    "hosts": [
+      "www.hongshan.com",
+      "hongshan.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F11",
+    "name": "启明创投：启明观点",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://www.qimingvc.com/cn/newsroom",
+    "original_url": "https://www.qimingvc.com/cn/newsroom",
+    "region": "中国基金",
+    "cron": "0 9 * * 1,4",
+    "core": true,
+    "hosts": [
+      "www.qimingvc.com",
+      "qimingvc.com"
+    ],
+    "path_prefix": "/cn/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F12",
+    "name": "源码资本：研究与创业者内容",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://sourcecodecap.com/view/",
+    "original_url": "https://sourcecodecap.com/view/",
+    "region": "中国基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "sourcecodecap.com",
+      "www.sourcecodecap.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F13",
+    "name": "奇绩创坛：社区精选内容",
+    "group": "startup",
+    "kind": "listing",
+    "url": "https://apply.miracleplus.com/high_quality_content",
+    "original_url": "https://apply.miracleplus.com/high_quality_content",
+    "region": "中国加速器",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "apply.miracleplus.com",
+      "www.apply.miracleplus.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "F14",
+    "name": "Coatue：研究与公开观点",
+    "group": "investment",
+    "kind": "listing",
+    "url": "https://www.coatue.com/takes",
+    "original_url": "https://www.coatue.com/takes",
+    "region": "海外基金",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "www.coatue.com",
+      "coatue.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C01",
+    "name": "OpenAI：Economic Research / Signals",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://openai.com/signals/research/",
+    "original_url": "https://openai.com/signals/research/",
+    "region": "海外",
+    "cron": "0 9 * * 1,3,5",
+    "core": true,
+    "hosts": [
+      "openai.com",
+      "www.openai.com"
+    ],
+    "path_prefix": "/index/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C02",
+    "name": "Anthropic：Economic Index与Engineering",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://www.anthropic.com/research",
+    "original_url": "https://www.anthropic.com/economic-index",
+    "region": "海外",
+    "cron": "0 9 * * 1,3,5",
+    "core": true,
+    "hosts": [
+      "www.anthropic.com",
+      "anthropic.com"
+    ],
+    "path_prefix": "/research/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C03",
+    "name": "Google DeepMind：Blog与Research",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://deepmind.google/blog/",
+    "original_url": "https://deepmind.google/blog/",
+    "region": "海外",
+    "cron": "0 9 * * 1,3,5",
+    "core": true,
+    "hosts": [
+      "deepmind.google",
+      "www.deepmind.google"
+    ],
+    "path_prefix": "/blog/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C04",
+    "name": "Google Research：Blog",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://research.google/blog/",
+    "original_url": "https://research.google/blog/",
+    "region": "海外",
+    "cron": "0 9 * * 1,3,5",
+    "core": false,
+    "hosts": [
+      "research.google",
+      "www.research.google"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C05",
+    "name": "Microsoft Research：Publications",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://www.microsoft.com/en-us/research/publications/",
+    "original_url": "https://www.microsoft.com/en-us/research/publications/",
+    "region": "海外",
+    "cron": "0 9 * * 1,3,5",
+    "core": true,
+    "hosts": [
+      "www.microsoft.com",
+      "microsoft.com"
+    ],
+    "path_prefix": "/en-us/research/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C06",
+    "name": "Amazon Science",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://www.amazon.science/",
+    "original_url": "https://www.amazon.science/",
+    "region": "海外",
+    "cron": "0 9 * * 1,3,5",
+    "core": false,
+    "hosts": [
+      "www.amazon.science",
+      "amazon.science"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C07",
+    "name": "Qwen：技术与开源发布",
+    "group": "open_source",
+    "kind": "listing",
+    "url": "https://github.com/QwenLM",
+    "original_url": "https://github.com/QwenLM",
+    "region": "中国",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "github.com",
+      "www.github.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C08",
+    "name": "DeepSeek：官方代码与报告",
+    "group": "open_source",
+    "kind": "listing",
+    "url": "https://github.com/deepseek-ai",
+    "original_url": "https://github.com/deepseek-ai",
+    "region": "中国",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "github.com",
+      "www.github.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C09",
+    "name": "腾讯：投资者关系与业绩",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://www.tencent.com/zh-cn/investors/financial-reports/",
+    "original_url": "https://www.tencent.com/zh-cn/investors/financial-reports/",
+    "region": "中国",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www.tencent.com",
+      "tencent.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C10",
+    "name": "阿里巴巴：季度报告与电话会",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://www.alibabagroup.com/zh-HK/ir-financial-reports-quarterly-results",
+    "original_url": "https://www.alibabagroup.com/zh-HK/ir-financial-reports-quarterly-results",
+    "region": "中国",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www.alibabagroup.com",
+      "alibabagroup.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C11",
+    "name": "华为：年度报告",
+    "group": "filing",
+    "kind": "url",
+    "url": "https://www.huawei.com/cn/annual-report",
+    "original_url": "https://www.huawei.com/cn/annual-report",
+    "region": "中国",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www.huawei.com",
+      "huawei.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C12",
+    "name": "百度：投资者关系",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://ir.baidu.com/",
+    "original_url": "https://ir.baidu.com/",
+    "region": "中国",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "ir.baidu.com",
+      "www.ir.baidu.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C13",
+    "name": "字节跳动 Seed：研究博客",
+    "group": "enterprise",
+    "kind": "listing",
+    "url": "https://seed.bytedance.com/en/blog_list/frontier-research",
+    "original_url": "https://seed.bytedance.com/en/blog_list/frontier-research",
+    "region": "中国",
+    "cron": "0 9 * * 1,3,5",
+    "core": false,
+    "hosts": [
+      "seed.bytedance.com",
+      "www.seed.bytedance.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C14",
+    "name": "NVIDIA：投资者关系",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://investor.nvidia.com/",
+    "original_url": "https://investor.nvidia.com/",
+    "region": "海外",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "investor.nvidia.com",
+      "www.investor.nvidia.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C15",
+    "name": "Salesforce：投资者关系",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://investor.salesforce.com/",
+    "original_url": "https://investor.salesforce.com/",
+    "region": "海外",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "investor.salesforce.com",
+      "www.investor.salesforce.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C16",
+    "name": "Microsoft：财务报告与电话会",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://www.microsoft.com/en-us/Investor/",
+    "original_url": "https://www.microsoft.com/en-us/Investor/",
+    "region": "海外",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www.microsoft.com",
+      "microsoft.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C17",
+    "name": "Amazon：投资者关系与股东信",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://ir.aboutamazon.com/",
+    "original_url": "https://ir.aboutamazon.com/",
+    "region": "海外",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "ir.aboutamazon.com",
+      "www.ir.aboutamazon.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C18",
+    "name": "Alphabet：投资者关系",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://abc.xyz/investor/",
+    "original_url": "https://abc.xyz/investor/",
+    "region": "海外",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "abc.xyz",
+      "www.abc.xyz"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "C19",
+    "name": "Meta：投资者关系",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://investor.atmeta.com/",
+    "original_url": "https://investor.atmeta.com/",
+    "region": "海外",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "investor.atmeta.com",
+      "www.investor.atmeta.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D01",
+    "name": "METR：Research",
+    "group": "data",
+    "kind": "listing",
+    "url": "https://metr.org/research/",
+    "original_url": "https://metr.org/research/",
+    "region": "独立研究",
+    "cron": "0 9 * * 5",
+    "core": true,
+    "hosts": [
+      "metr.org",
+      "www.metr.org"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D02",
+    "name": "Epoch AI：模型数据及方法说明",
+    "group": "data",
+    "kind": "url",
+    "url": "https://epoch.ai/data/ai-models",
+    "original_url": "https://epoch.ai/data/ai-models",
+    "region": "独立研究",
+    "cron": "0 9 * * 5",
+    "core": true,
+    "hosts": [
+      "epoch.ai",
+      "www.epoch.ai"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D03",
+    "name": "美国 Census：BTOS",
+    "group": "data",
+    "kind": "url",
+    "url": "https://www.census.gov/hfp/btos/data_downloads",
+    "original_url": "https://www.census.gov/hfp/btos/data_downloads",
+    "region": "美国官方",
+    "cron": "0 9 * * 5",
+    "core": true,
+    "hosts": [
+      "www.census.gov",
+      "census.gov"
+    ],
+    "path_prefix": "/hfp/btos/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D04",
+    "name": "OECD AI Policy Observatory",
+    "group": "data",
+    "kind": "listing",
+    "url": "https://oecd.ai/",
+    "original_url": "https://oecd.ai/",
+    "region": "国际组织",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "oecd.ai",
+      "www.oecd.ai"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D05",
+    "name": "SEC：EDGAR",
+    "group": "filing",
+    "kind": "listing",
+    "url": "https://www.sec.gov/edgar/search/",
+    "original_url": "https://www.sec.gov/edgar/search/",
+    "region": "美国官方",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www.sec.gov",
+      "sec.gov"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D06",
+    "name": "巨潮资讯",
+    "group": "filing",
+    "kind": "manual",
+    "url": "https://www.cninfo.com.cn/",
+    "original_url": "https://www.cninfo.com.cn/",
+    "region": "中国法定披露平台",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www.cninfo.com.cn",
+      "cninfo.com.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D07",
+    "name": "香港交易所：披露易标题检索",
+    "group": "filing",
+    "kind": "manual",
+    "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh",
+    "original_url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh",
+    "region": "香港披露平台",
+    "cron": "0 8 * * *",
+    "core": false,
+    "hosts": [
+      "www1.hkexnews.hk",
+      "www.www1.hkexnews.hk"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "D08",
+    "name": "AEA RCT Registry：预注册与试验设计",
+    "group": "data",
+    "kind": "listing",
+    "url": "https://www.socialscienceregistry.org/",
+    "original_url": "https://www.socialscienceregistry.org/",
+    "region": "全球",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "www.socialscienceregistry.org",
+      "socialscienceregistry.org"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P01",
+    "name": "中国政府采购网：采购与中标",
+    "group": "procurement",
+    "kind": "listing",
+    "url": "https://www.ccgp.gov.cn/xxgg/",
+    "original_url": "https://www.ccgp.gov.cn/xxgg/",
+    "region": "中国",
+    "cron": "0 8 * * 1-5",
+    "core": true,
+    "hosts": [
+      "www.ccgp.gov.cn"
+    ],
+    "path_prefix": "/cggg/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": [
+      "人工智能",
+      "算力",
+      "大模型",
+      "材料"
+    ]
+  },
+  {
+    "id": "P02",
+    "name": "NIST AI 风险管理框架",
+    "group": "standards",
+    "kind": "url",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "original_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "region": "全球/美国",
+    "cron": "0 9 * * 3",
+    "core": true,
+    "hosts": [
+      "www.nist.gov"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P03",
+    "name": "W3C 标准与草案",
+    "group": "standards",
+    "kind": "listing",
+    "url": "https://www.w3.org/TR/",
+    "original_url": "https://www.w3.org/TR/",
+    "region": "全球/美国",
+    "cron": "0 9 * * 3",
+    "core": true,
+    "hosts": [
+      "www.w3.org"
+    ],
+    "path_prefix": "/TR/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": [
+      "AI",
+      "data",
+      "accessibility",
+      "webgpu"
+    ]
+  },
+  {
+    "id": "P04",
+    "name": "PyTorch 正式版本",
+    "group": "open_source",
+    "kind": "releases",
+    "url": "https://api.github.com/repos/pytorch/pytorch/releases",
+    "original_url": "https://api.github.com/repos/pytorch/pytorch/releases",
+    "region": "全球/美国",
+    "cron": "0 9 * * 1,4",
+    "core": true,
+    "hosts": [
+      "api.github.com",
+      "github.com"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P05",
+    "name": "国家知识产权局：专利检索",
+    "group": "patent",
+    "kind": "manual",
+    "url": "https://cponline.cnipa.gov.cn/",
+    "original_url": "https://cponline.cnipa.gov.cn/",
+    "region": "中国",
+    "cron": "0 9 1 * *",
+    "core": false,
+    "hosts": [
+      "cponline.cnipa.gov.cn"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P06",
+    "name": "SEC EDGAR：NVIDIA 申报",
+    "group": "filing",
+    "kind": "edgar",
+    "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+    "original_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+    "region": "全球/美国",
+    "cron": "0 8 * * *",
+    "core": true,
+    "hosts": [
+      "data.sec.gov",
+      "www.sec.gov"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P07",
+    "name": "MLCommons：数据中心推理评测",
+    "group": "data",
+    "kind": "url",
+    "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+    "original_url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+    "region": "全球",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "mlcommons.org"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P08",
+    "name": "Crossref：撤稿与更正记录",
+    "group": "integrity",
+    "kind": "manual",
+    "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+    "original_url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+    "region": "全球",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "www.crossref.org"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P09",
+    "name": "USAspending：美国合同与公共支出",
+    "group": "procurement",
+    "kind": "manual",
+    "url": "https://api.usaspending.gov/",
+    "original_url": "https://api.usaspending.gov/",
+    "region": "美国",
+    "cron": "0 9 * * 1,4",
+    "core": false,
+    "hosts": [
+      "api.usaspending.gov"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P10",
+    "name": "美国 BLS：岗位空缺与流动调查",
+    "group": "data",
+    "kind": "listing",
+    "url": "https://www.bls.gov/jlt/",
+    "original_url": "https://www.bls.gov/jlt/",
+    "region": "美国",
+    "cron": "0 9 * * 5",
+    "core": false,
+    "hosts": [
+      "www.bls.gov"
+    ],
+    "path_prefix": "/news.release/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P11",
+    "name": "WIPO PATENTSCOPE：全球专利检索",
+    "group": "patent",
+    "kind": "manual",
+    "url": "https://www.wipo.int/en/web/patentscope/",
+    "original_url": "https://www.wipo.int/en/web/patentscope/",
+    "region": "全球",
+    "cron": "0 9 1 * *",
+    "core": false,
+    "hosts": [
+      "www.wipo.int"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P12",
+    "name": "EUR-Lex：欧盟官方公报",
+    "group": "standards",
+    "kind": "manual",
+    "url": "https://eur-lex.europa.eu/oj/direct-access.html",
+    "original_url": "https://eur-lex.europa.eu/oj/direct-access.html",
+    "region": "欧盟",
+    "cron": "0 8 * * 1-5",
+    "core": false,
+    "hosts": [
+      "eur-lex.europa.eu"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "P13",
+    "name": "ClinicalTrials.gov：公开试验登记",
+    "group": "academic",
+    "kind": "manual",
+    "url": "https://clinicaltrials.gov/",
+    "original_url": "https://clinicaltrials.gov/",
+    "region": "全球",
+    "cron": "0 9 * * 4",
+    "core": false,
+    "hosts": [
+      "clinicaltrials.gov"
+    ],
+    "path_prefix": "/",
+    "tracks": [
+      "ai",
+      "studio",
+      "ai4m"
+    ],
+    "keywords": []
+  }
+]
