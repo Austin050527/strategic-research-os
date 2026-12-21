@@ -29,7 +29,7 @@
 
     return `
       <div class="subtabs">
-        <button type="button" class="subtab-btn ${tab === "copilot" ? "active" : ""}" data-switch-intake-tab="copilot">✦ 问战略参谋（全库 17,833 边）</button>
+        <button type="button" class="subtab-btn ${tab === "copilot" ? "active" : ""}" data-switch-intake-tab="copilot">✦ 问战略参谋（全库 53,048 边）</button>
         <button type="button" class="subtab-btn ${tab === "text" ? "active" : ""}" data-switch-intake-tab="text">粘贴文本 / 案例</button>
         <button type="button" class="subtab-btn ${tab === "file" ? "active" : ""}" data-switch-intake-tab="file">上传文件 (PDF/Word)</button>
         <button type="button" class="subtab-btn ${tab === "url" ? "active" : ""}" data-switch-intake-tab="url">粘贴网页链接</button>
@@ -44,7 +44,7 @@
     const qVal = ov.copilotQuestion || "";
     return `
       <p style="margin:0 0 10px;font-size:13px;color:var(--muted);">
-        直接向 <strong>DeepSeek 首席战略参谋</strong>提问。系统会实时检索全库 <strong>1,032 篇文献 / 17,833 条 HLG 逻辑边、18 项冲突矩阵与 79 家标杆档案</strong>，按「核心判断 → 深度综合 → 支撑证据 → 反证与盲区 → 下一步验证」结构作答，并附上可一键穿透原文的 HLG 逻辑卡片。
+        直接向 <strong>DeepSeek 首席战略参谋</strong>提问。系统会实时检索全库 <strong>3,480 篇文献 / 53,048 条 HLG 逻辑边、18 项冲突矩阵与 79 家标杆档案</strong>，按「核心判断 → 深度综合 → 支撑证据 → 反证与盲区 → 下一步验证」结构作答，并附上可一键穿透原文的 HLG 逻辑卡片。
       </p>
       <div class="filter-row" style="margin-bottom:10px;">
         ${STARTER_QUESTIONS.map((sq, idx) => `
@@ -283,7 +283,7 @@
 
   const PIPELINE_STEPS_META = [
     { step: 1, key: "preclean_frame", label: "① 预清洗与意图/立题解析" },
-    { step: 2, key: "hlg_extract_recall", label: "② 全量 1,032 篇后端 HLG 大库提取与对照" },
+    { step: 2, key: "hlg_extract_recall", label: "② 全量 3,480 篇后端 HLG 大库提取与对照" },
     { step: 3, key: "tree_hypotheses", label: "③ 3 阶段问题树与正反假设拆解" },
     { step: 4, key: "evidence_conflicts", label: "④ 证据锚定与显式分歧/红军挑刺" },
     { step: 5, key: "proposals_commit", label: "⑤ 行动提案与止损线综合" },
@@ -356,8 +356,8 @@
         <input type="hidden" name="mode" value="${esc(mode)}" />
         ${mode === "question" ? `
           <div class="theory-card" style="margin-bottom:4px;">
-            <h4>从零发起深度研究（直接提取 1,032 篇 / 17,833 边后端 HLG 大库 + 完整论证过程）</h4>
-            <p>输入研究问题后，系统自动执行 <strong>5 步深研流水线</strong>：通过中英双语锚点直接从 <strong>1,032 篇后端 HLG 文献库（17,833 条逻辑边，含全量 997 篇战略信号库）</strong> 平衡提取正向验证与反证约束边（底库缺口才显式标「模型推断/待补一手数据」），产出 3 阶段 × 7 道问+结子题（含 L2 下钻）、四段式论据、正反假设、显式分歧与行动提案。</p>
+            <h4>从零发起深度研究（直接提取 3,480 篇 / 53,048 边后端 HLG 大库 + 完整论证过程）</h4>
+            <p>输入研究问题后，系统自动执行 <strong>5 步深研流水线</strong>：通过中英双语锚点直接从 <strong>3,480 篇后端 HLG 文献库（53,048 条逻辑边，含全量 997 篇战略信号库）</strong> 平衡提取正向验证与反证约束边（底库缺口才显式标「模型推断/待补一手数据」），产出 3 阶段 × 7 道问+结子题（含 L2 下钻）、四段式论据、正反假设、显式分歧与行动提案。</p>
           </div>
           <label>研究问题简称（显示在首页卡片和顶部导航栏）
             <input name="name" required value="${esc(o.draftName || "")}" placeholder="例如：具身智能工业落地 / 固态电池量产拐点" />
@@ -378,8 +378,8 @@
           </label>
         ` : `
           <div class="theory-card" style="margin-bottom:4px;border-left:3.5px solid var(--pine);">
-            <h4>拖入文档作检索探针 → 直接提取 1,032 篇后端 HLG 大库并自动立题深研</h4>
-            <p>支持直接拖拽或上传 <strong>Word (.docx) / PDF (.pdf) / Markdown (.md) / TXT (.txt)</strong>（本地版与在线网页版均原生解析）。无需手动敲字，默认以<strong>全量 1,032 篇 / 17,833 边后端 HLG 数据库</strong>为主源提取跨机构实证，同时将上传文档作为问题探针与局部对照。</p>
+            <h4>拖入文档作检索探针 → 直接提取 3,480 篇后端 HLG 大库并自动立题深研</h4>
+            <p>支持直接拖拽或上传 <strong>Word (.docx) / PDF (.pdf) / Markdown (.md) / TXT (.txt)</strong>（本地版与在线网页版均原生解析）。无需手动敲字，默认以<strong>全量 3,480 篇 / 53,048 边后端 HLG 数据库</strong>为主源提取跨机构实证，同时将上传文档作为问题探针与局部对照。</p>
           </div>
         `}
 
@@ -455,11 +455,11 @@
 
         <div class="c-block" style="padding:10px 14px;background:#f3faf6;border-color:#b8d4c8;margin:2px 0;">
           <label style="margin:0;display:grid;gap:5px;">
-            <span style="font-size:12.5px;font-weight:700;color:var(--pine);">🕸️ HLG 逻辑图谱提取来源（已接入全量 1,032 篇文献 / 17,833 条 HLG 边）</span>
+            <span style="font-size:12.5px;font-weight:700;color:var(--pine);">🕸️ HLG 逻辑图谱提取来源（已接入全量 3,480 篇文献 / 53,048 条 HLG 边）</span>
             <select name="hlg_source_mode" style="padding:7px 10px;border:1px solid var(--pine);border-radius:8px;background:#fff;font-size:12.5px;color:var(--ink);">
-              <option value="corpus_997_primary" ${(o.hlgSourceMode || "corpus_997_primary") === "corpus_997_primary" ? "selected" : ""}>🎯 直接从 1,032 篇后端 HLG 大库提取为主（推荐 · 10–12 条跨机构大库边 + 最多 3 条文档对照边）</option>
-              <option value="corpus_997_only" ${o.hlgSourceMode === "corpus_997_only" ? "selected" : ""}>📚 仅从 1,032 篇后端 HLG 大库提取（上传文档仅作问题识别与双语检索探针，不抽取单篇边）</option>
-              <option value="doc_and_corpus_blend" ${o.hlgSourceMode === "doc_and_corpus_blend" ? "selected" : ""}>⚖️ 上传文档 Stage 2 + 1,032 篇后端大库均衡融合（适合深度解剖特定公司 BP）</option>
+              <option value="corpus_997_primary" ${(o.hlgSourceMode || "corpus_997_primary") === "corpus_997_primary" ? "selected" : ""}>🎯 直接从 3,480 篇后端 HLG 大库提取为主（推荐 · 10–12 条跨机构大库边 + 最多 3 条文档对照边）</option>
+              <option value="corpus_997_only" ${o.hlgSourceMode === "corpus_997_only" ? "selected" : ""}>📚 仅从 3,480 篇后端 HLG 大库提取（上传文档仅作问题识别与双语检索探针，不抽取单篇边）</option>
+              <option value="doc_and_corpus_blend" ${o.hlgSourceMode === "doc_and_corpus_blend" ? "selected" : ""}>⚖️ 上传文档 Stage 2 + 3,480 篇后端大库均衡融合（适合深度解剖特定公司 BP）</option>
             </select>
           </label>
         </div>
@@ -467,7 +467,7 @@
         ${mode === "question" ? `
           <label style="display:flex;align-items:center;gap:8px;flex-direction:row;cursor:pointer;background:var(--pine-soft);padding:10px 12px;border-radius:10px;color:var(--pine);font-weight:600;">
             <input type="checkbox" name="deep_research" value="true" ${isDeep ? "checked" : ""} style="width:auto;" />
-            <span>🚀 启动全流程深度研究（直接提取 1,032 篇后端 HLG 大库 + 3 阶段四段论据 + 显式分歧 + 行动提案，推荐）</span>
+            <span>🚀 启动全流程深度研究（直接提取 3,480 篇后端 HLG 大库 + 3 阶段四段论据 + 显式分歧 + 行动提案，推荐）</span>
           </label>` : `<input type="hidden" name="deep_research" value="true" />`}
 
         <div class="btn-row">
@@ -517,7 +517,7 @@
         <div class="diff-grid">
           <div class="c-block">
             <h4 style="margin:0 0 6px;color:var(--pine);">1. 单文件离线交互 HTML 快照</h4>
-            <p class="c-summary" style="margin-bottom:12px;">零依赖单个 HTML 文件，发给老板或外部伙伴双击即开，保留三大议题与全量 1,032 篇 / 17,833 条 HLG 多跳。</p>
+            <p class="c-summary" style="margin-bottom:12px;">零依赖单个 HTML 文件，发给老板或外部伙伴双击即开，保留三大议题与全量 3,480 篇 / 53,048 条 HLG 多跳。</p>
             <button type="button" class="btn-pine" data-run-export="html_snapshot">生成并下载 HTML 快照</button>
           </div>
           <div class="c-block">

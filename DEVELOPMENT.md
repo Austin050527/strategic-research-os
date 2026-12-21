@@ -6,7 +6,7 @@
 
 一个战略研究工作台：把「研究问题 → 拆解 → 证据 → 分歧 → 拍板 → 复核」做成可追溯、可持续更新的系统。每条结论都能下钻到 HLG 逻辑边（层级逻辑图谱）、原文和证据等级。
 
-当前内置 4 条研究议题（AI 与价值创造 / Venture Studio / AI4M 材料科学 / 2026 总结与 2027 预测），底库约 1,200 篇文献、18,000+ 条 HLG 逻辑边。
+当前内置 4 条研究议题（AI 与价值创造 / Venture Studio / AI4M 材料科学 / 2026 总结与 2027 预测），底库约 3,480 篇去重文献、53,048 条 HLG 逻辑边、400 家机构与 274 条信源。
 
 ## 2. 技术栈
 
@@ -19,6 +19,8 @@
 | 部署 | Dockerfile / compose、Railway、Render、Hugging Face Spaces |
 
 ## 3. 本地启动
+
+> 注意：`backend/db/sros_v4.db`（约 172 MB）通过 **Git LFS** 托管，首次拉取请确保本机已安装 Git LFS（`git lfs install && git lfs pull`）。
 
 ```bash
 pip install -r requirements.txt
@@ -35,13 +37,14 @@ backend/
   app.py                      # FastAPI 入口与全部 /api/v4/* 路由
   db/repository.py            # 数据访问层（议题、HLG、决策、提案、版本史）
   db/schema_sqlite.sql        # 表结构（另有 schema_pg.sql 供迁移 PostgreSQL 参考）
-  db/sros_v4.db               # 当前数据快照（约 50 MB，已入库，开箱可用）
+  db/sros_v4.db               # 当前数据快照（约 172 MB，Git LFS 托管，开箱可用）
   agents/                     # 8 个智能体 + 深研合成器（deep_research_synthesizer.py）
   services/                   # 导出、Stage 2 引擎、信源系统、鉴权、调度
   migrate_v4.py               # 从原始研究资料重建数据库（见第 6 节）
   track_enrichment_v53.py     # AI / Studio 议题内容
   track_logic_v58.py          # AI / Studio 议题逻辑重梳覆盖层（幂等）
   track_market_outlook_v59.py # 第 4 议题导入脚本 + *_data.json 数据
+  sync_hlg_v60.py             # HLG 扩充底库无重复深度同步脚本（幂等）
 frontend/
   index.html, source-center.html
   js/api.js                   # 前后端接口层；同时包含「离线快照模式」的浏览器端实现

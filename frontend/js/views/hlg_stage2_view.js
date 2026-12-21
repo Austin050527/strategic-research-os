@@ -444,7 +444,7 @@
           <div class="s2-filter-block">
             <label>研究议题切片</label>
             <select data-s2-filter="trackId">
-              <option value="all" ${s2.trackId === "all" ? "selected" : ""}>全部议题（全库 17,833+ 边）</option>
+              <option value="all" ${s2.trackId === "all" ? "selected" : ""}>全部议题（全库 53,048+ 边）</option>
               ${tracks.map((tr) => `<option value="${esc(tr.track_id)}" ${s2.trackId === tr.track_id ? "selected" : ""}>${esc(tr.name)}</option>`).join("")}
             </select>
           </div>
@@ -671,7 +671,7 @@
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
                   <div>
                     <strong style="font-size:13px;color:var(--pine);">一键转化为独立战略研究台（含论据、分歧与论证过程）</strong>
-                    <div style="font-size:12px;color:var(--muted);margin-top:2px;">直接基于上方已抽取的 ${(res.merged_graph?.edges || []).length} 条 Stage 2 HLG 逻辑边 + 全库 1,032 篇 / 17,833 边召回，自动立题并生成 3 阶段完整研究台</div>
+                    <div style="font-size:12px;color:var(--muted);margin-top:2px;">直接基于上方已抽取的 ${(res.merged_graph?.edges || []).length} 条 Stage 2 HLG 逻辑边 + 全库 3,480 篇 / 53,048 边召回，自动立题并生成 3 阶段完整研究台</div>
                   </div>
                   <button type="button" class="btn-pine" style="padding:7px 14px;font-size:12.5px;font-weight:700;" data-s2-to-deep-track>🚀 基于本次 Stage 2 HLG 生成新研究议题（含论据与论证过程）→</button>
                 </div>
@@ -698,7 +698,7 @@
               <ul>
                 <li><strong>Step 1 · 定制三层 Schema</strong>：一键套用 v2.2 战略信号 16 域、AI4M 物理建模或企业 BP 诊断模板。</li>
                 <li><strong>Step 2 · 零 LLM 确定性预清洗门禁</strong>：入库前自动拦截空话套话、缺分母百分比、账面 MOIC 混写实收 DPI 与自报升格。</li>
-                <li><strong>Step 3 · 实时建图 × 全库碰撞 × 一键入库</strong>：同心三环 / 三层泳道即时交互，自动对撞全库 17,833 边与 18 组显式分歧，一键融合进 SQLite / 离线快照。</li>
+                <li><strong>Step 3 · 实时建图 × 全库碰撞 × 一键入库</strong>：同心三环 / 三层泳道即时交互，自动对撞全库 53,048 边与 18 组显式分歧，一键融合进 SQLite / 离线快照。</li>
               </ul>
               <button type="button" class="btn-pine" style="margin-top:8px;" data-s2-load-and-run-demo>✦ 一键加载 3 篇示例并运行 Stage 2 建图</button>
             </div>`}
@@ -715,10 +715,10 @@
           <div>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
               <span class="depth-pill">HLG Stage 2 内嵌工坊 · v5.7</span>
-              <span class="mm-logic-pill" style="max-width:none;">全量 1,032 篇 / 17,833 边战略逻辑大库 × 确定性预清洗门禁 × 语义聚类</span>
+              <span class="mm-logic-pill" style="max-width:none;">全量 3,480 篇 / 53,048 边战略逻辑大库 × 确定性预清洗门禁 × 语义聚类</span>
             </div>
             <h1>HLG Stage 2 交互图谱与实时建图工坊</h1>
-            <p>一边在 <strong>1,032 篇 / 17,833+ 边全量战略逻辑图谱</strong> 里切换同心三环 / 三层泳道 / 中心星图与语义聚类玩转多跳溯源，一边直接投喂单篇或批量文档跑 <strong>Stage 2 建图 + 全库冲突碰撞 + 一键融合入库</strong>。</p>
+            <p>一边在 <strong>3,480 篇 / 53,048+ 边全量战略逻辑图谱</strong> 里切换同心三环 / 三层泳道 / 中心星图与语义聚类玩转多跳溯源，一边直接投喂单篇或批量文档跑 <strong>Stage 2 建图 + 全库冲突碰撞 + 一键融合入库</strong>。</p>
           </div>
           <div class="s2-hero-tabs" role="tablist">
             <button type="button" class="s2-main-tab ${s2.subtab === "explorer" ? "active" : ""}" data-s2-subtab="explorer">🕸️ 全量 HLG 交互探索台</button>

@@ -750,7 +750,7 @@
 
   function originBadge(origin) {
     if (origin === "doc_stage2") return `<span class="status-pill supported">上传文档对照边</span>`;
-    if (origin === "corpus_recall") return `<span class="status-pill contested">1,032 篇后端 HLG 大库提取</span>`;
+    if (origin === "corpus_recall") return `<span class="status-pill contested">3,480 篇后端 HLG 大库提取</span>`;
     return `<span class="status-pill gap">模型推断 · 待补一手数据</span>`;
   }
 
@@ -772,14 +772,14 @@
     const firstTrace = traces[0] || {};
     const audit = firstTrace.epistemic_audit || {};
     const step2Metrics = ((firstTrace.steps || []).find((s) => s.key === "hlg_extract_recall") || {}).metrics || {};
-    const dbDocsLabel = step2Metrics.backend_db_docs ? `${Number(step2Metrics.backend_db_docs).toLocaleString()} 篇` : "1,032 篇";
-    const dbRelsLabel = step2Metrics.backend_db_relations ? `${Number(step2Metrics.backend_db_relations).toLocaleString()} 边` : "17,833 边";
+    const dbDocsLabel = step2Metrics.backend_db_docs ? `${Number(step2Metrics.backend_db_docs).toLocaleString()} 篇` : "3,480 篇";
+    const dbRelsLabel = step2Metrics.backend_db_relations ? `${Number(step2Metrics.backend_db_relations).toLocaleString()} 边` : "53,048 边";
     const modeNameMap = {
-      corpus_997_primary: "1,032 篇后端 HLG 大库主提取",
-      corpus_997_only: "纯 1,032 篇后端大库提取（文档仅作探针）",
+      corpus_997_primary: "3,480 篇后端 HLG 大库主提取",
+      corpus_997_only: "纯 3,480 篇后端大库提取（文档仅作探针）",
       doc_and_corpus_blend: "上传文档 + 后端大库均衡融合",
     };
-    const modeBadgeText = modeNameMap[step2Metrics.hlg_source_mode] || "1,032 篇后端 HLG 大库主提取";
+    const modeBadgeText = modeNameMap[step2Metrics.hlg_source_mode] || "3,480 篇后端 HLG 大库主提取";
 
     return `
       <div class="dr-trace-shell">

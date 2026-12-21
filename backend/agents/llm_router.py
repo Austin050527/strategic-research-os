@@ -11,7 +11,7 @@ from typing import Any
 
 import httpx
 
-DIRECT_CHINA_HOSTS = ("api.deepseek.com", "api.siliconflow.cn", "ark.cn-beijing.volces.com", "127.0.0.1", "localhost")
+DIRECT_CHINA_HOSTS = ("api.deepseek.com", "api.siliconflow.cn", "ark.cn-beijing.volces.com", "aliyuncs.com", "127.0.0.1", "localhost")
 
 
 class LLMRouter:

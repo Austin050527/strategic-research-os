@@ -227,7 +227,7 @@
   SROS.renderCorpusDrawer = function (ov) {
     const tab = SROS.state.corpusTab || "domains";
     const full = ov.corpusFull || {};
-    const stats = full.stats || { doc_count: 1032, org_count: 136, relation_count: 17833, domain_count: 26, core_covered: 16 };
+    const stats = full.stats || { doc_count: 3480, org_count: 400, relation_count: 53048, domain_count: 26, core_covered: 16 };
     const domains = full.domains || [];
     const relCounts = full.rel_type_counts || {};
     const relMeta = full.rel_meta || {};
@@ -271,6 +271,9 @@
       ["F", "F·投资与Studio"],
       ["D", "D·数据核验"],
       ["R", "R·核心精读"],
+      ["G", "G·政府政策"],
+      ["S", "S·标准专利"],
+      ["P", "P·买方采购"],
       ["AI4M", "AI4M 生态"],
     ];
     const relOrder = ["Challenges", "Shifts-Constraint", "Validates", "Signals", "Emerges-From", "Operationalizes", "Couples-With", "Anchors"];
@@ -278,7 +281,7 @@
     return `
       <div class="section-head" style="margin-bottom:8px;">
         <h2>核心战略域与扩展域热力矩阵（16 核心 + 通用扩展 + AI4M 材料专属域）</h2>
-        <button type="button" class="act-chip ${!activeDomId ? "is-verified" : ""}" data-corpus-filter="domain_id|">全库总览（${full.stats?.relation_count || 17833} 边）</button>
+        <button type="button" class="act-chip ${!activeDomId ? "is-verified" : ""}" data-corpus-filter="domain_id|">全库总览（${full.stats?.relation_count || 53048} 边）</button>
       </div>
       <div class="domain-heatmap">
         ${domains.map((d) => {
@@ -365,7 +368,7 @@
   function renderSignalsTab(ov, full, relMeta) {
     return `
       <form class="btn-row" data-filter-corpus style="margin-bottom:14px;">
-        <input name="q" value="${esc(ov.q || "")}" placeholder="在全量 17,833 条 HLG 逻辑边中检索概念、机构、反例或机制…" style="flex:1;min-width:180px;padding:7px 10px;border:1px solid var(--border-strong);border-radius:8px;" />
+        <input name="q" value="${esc(ov.q || "")}" placeholder="在全量 53,048 条 HLG 逻辑边中检索概念、机构、反例或机制…" style="flex:1;min-width:180px;padding:7px 10px;border:1px solid var(--border-strong);border-radius:8px;" />
         <select name="relation_type" style="padding:7px 10px;border:1px solid var(--border-strong);border-radius:8px;">
           <option value="">全部 8 类关系</option>
           ${Object.entries(relMeta || {}).map(([k, v]) => `<option value="${k}" ${ov.relation_type === k ? "selected" : ""}>${esc(v.cn)}</option>`).join("")}
@@ -417,7 +420,7 @@
     const docs = ov.docs || [];
     return `
       <form class="btn-row" data-search-pin-docs="${esc(ov.blockId)}" style="margin-bottom:12px;">
-        <input name="q" value="${esc(ov.q || "")}" placeholder="实时检索全库 1,032 篇文献（支持机构名、Studio、AI4M…）" style="flex:1;padding:8px 10px;border:1px solid var(--border-strong);border-radius:8px;" />
+        <input name="q" value="${esc(ov.q || "")}" placeholder="实时检索全库 3,480 篇文献（支持机构名、Studio、AI4M…）" style="flex:1;padding:8px 10px;border:1px solid var(--border-strong);border-radius:8px;" />
         <button type="submit" class="btn-secondary">搜索全库</button>
       </form>
       <p style="font-size:12px;color:var(--subtle);margin:0 0 10px;">当前匹配共 ${ov.total ?? docs.length} 篇（覆盖全量三议题底库）</p>
@@ -443,7 +446,7 @@
     const res = ov.results || { blocks: [], relations: [], documents: [], entities: [] };
     return `
       <form class="btn-row" data-global-search style="margin-bottom:14px;">
-        <input name="q" value="${esc(ov.q || "")}" autofocus placeholder="输入关键词搜索三大议题结论、全量 17,833 条 HLG 逻辑边、机构/AI4M 公司或文献…" style="flex:1;padding:9px 12px;border:1px solid var(--pine);border-radius:8px;" />
+        <input name="q" value="${esc(ov.q || "")}" autofocus placeholder="输入关键词搜索四大议题结论、全量 53,048 条 HLG 逻辑边、机构/公司或文献…" style="flex:1;padding:9px 12px;border:1px solid var(--pine);border-radius:8px;" />
         <button type="submit" class="btn-pine">检索</button>
       </form>
       ${res.blocks.length ? `<div class="section-head"><h2>匹配研究结论（${res.blocks.length}）</h2></div>

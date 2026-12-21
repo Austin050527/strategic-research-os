@@ -2111,7 +2111,7 @@ class DeepResearchSynthesizerAgent:
                 LEFT JOIN documents d ON d.doc_id = r.doc_id
                 WHERE r.status = 'active' AND ({' OR '.join(like_clauses)})
                 ORDER BY r.is_high_signal DESC, r.confidence DESC
-                LIMIT 4500
+                LIMIT 7500
             """
             rows = con.execute(sql, like_params).fetchall()
             if len(rows) < 12:
@@ -2159,7 +2159,7 @@ class DeepResearchSynthesizerAgent:
 
             rt = r["relation_type"]
             sig_bonus = 0.45 if rt in ("Challenges", "Shifts-Constraint") else (0.3 if rt in ("Validates", "Operationalizes") else 0.12)
-            all997_bonus = 0.08 if str(r["rel_id"]).startswith("A997-") else 0.0
+            all997_bonus = 0.08 if str(r["rel_id"]).startswith(("A997-", "H60-")) else 0.0
             score = hits * 1.0 + node_hits * 0.75 + sig_bonus + float(r["confidence"] or 0.8) * 0.4 + all997_bonus
             scored.append((score, dict(r)))
 

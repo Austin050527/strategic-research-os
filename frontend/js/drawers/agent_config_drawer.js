@@ -16,8 +16,8 @@
     return `
       ${byok ? `
         <div class="theory-card" style="margin-bottom:12px;border-left:3px solid var(--pine);">
-          <h4>云端在线轻装版（全量 1,032 篇 / 17,833 边 HLG + 浏览器直连真 DeepSeek）</h4>
-          <p>当前页面已内置全部 <strong>1,032 篇文献 / 17,833 条 HLG 图谱</strong>与三大战略议题；在下方粘贴您的 DeepSeek API Key 即可<strong>从浏览器直接实时调用真 DeepSeek 战略参谋</strong>（密钥仅存您自己的浏览器缓存，绝不上传或暴露给任何第三方）。</p>
+          <h4>云端在线轻装版（全量 3,480 篇 / 53,048 边 HLG + 浏览器直连真 DeepSeek）</h4>
+          <p>当前页面已内置全部 <strong>3,480 篇文献 / 53,048 条 HLG 图谱</strong>与四大战略议题；在下方粘贴您的 DeepSeek API Key 即可<strong>从浏览器直接实时调用真 DeepSeek 战略参谋</strong>（密钥仅存您自己的浏览器缓存，绝不上传或暴露给任何第三方）。</p>
         </div>` : ""}
       ${cloudMode ? `
         <div class="theory-card" style="margin-bottom:12px;border-left:3px solid var(--pine);">

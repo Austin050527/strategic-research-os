@@ -1697,6 +1697,12 @@ def run_migration(db_path: pathlib.Path = DEFAULT_DB_PATH, force_rebuild: bool =
         tau_cnt = con.execute("SELECT COUNT(*) FROM hlg_relations WHERE rationale_tau_json != '{}'").fetchone()[0]
 
     v22.close()
+    # v6.0: deep-sync expanded HLG Intelligence DB if present (idempotent, zero duplication)
+    try:
+        from backend.sync_hlg_v60 import sync_expanded_hlg
+        print("  [v6.0 HLG deep-sync]", sync_expanded_hlg(target_db=db_path, create_backup=False))
+    except Exception as exc:
+        print("  [v6.0 HLG deep-sync skipped]", exc)
     print("=== SR-OS v4.0 Migration Complete ===")
     print("DB Path:", db_path)
     for k, v in counts.items():

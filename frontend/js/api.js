@@ -1864,7 +1864,7 @@
         if (hitCnt === 0) continue;
         if (r.is_high_signal) sc += 0.7;
         if (r.relation_type === "Challenges" || r.relation_type === "Shifts-Constraint") sc += 0.45;
-        if (String(r.rel_id || "").startsWith("A997-REL-")) sc += 0.35;
+        if (String(r.rel_id || "").startsWith("A997-REL-") || String(r.rel_id || "").startsWith("H60-REL-")) sc += 0.35;
         if (r.evidence_grade === "A-已核实事实") sc += 0.25;
         scoredCorpus.push({ r, sc });
       }

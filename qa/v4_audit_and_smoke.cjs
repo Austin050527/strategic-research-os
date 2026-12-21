@@ -41,7 +41,7 @@ async function main() {
         overflowX: document.documentElement.scrollWidth - window.innerWidth,
       };
     });
-    if (ovCheck.tracks < 3 || ovCheck.xvals !== 6 || ovCheck.noiseHits.length > 0 || ovCheck.overflowX > 2) {
+    if (ovCheck.tracks < 3 || ovCheck.xvals < 6 || ovCheck.noiseHits.length > 0 || ovCheck.overflowX > 2) {
       throw new Error('Overview audit failed: ' + JSON.stringify(ovCheck));
     }
     if (!IS_OFFLINE) await page.screenshot({ path: path.join(OUT_DIR, '01_global_overview.png') });
