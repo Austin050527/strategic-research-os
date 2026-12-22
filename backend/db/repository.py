@@ -18,16 +18,128 @@ DEFAULT_DB_PATH = DB_DIR / "sros_v4.db"
 SCHEMA_SQLITE_PATH = DB_DIR / "schema_sqlite.sql"
 
 
+_SYNCED_VOLUME_TARGETS: set[str] = set()
+
+
+def _is_valid_sqlite_file(path: pathlib.Path) -> bool:
+    try:
+        if not path.is_file() or path.stat().st_size < 1024:
+            return False
+        with path.open("rb") as f:
+            return f.read(16) == b"SQLite format 3\x00"
+    except Exception:
+        return False
+
+
+def _auto_sync_bundled_db_into_volume(bundled: pathlib.Path, target: pathlib.Path) -> None:
+    """Incrementally merge newer bundled HLG corpus/tracks into a persistent volume DB without losing online decisions."""
+    key = str(target.resolve())
+    if key in _SYNCED_VOLUME_TARGETS:
+        return
+    _SYNCED_VOLUME_TARGETS.add(key)
+
+    if not _is_valid_sqlite_file(bundled):
+        print(f"[SR-OS] WARNING: bundled DB {bundled} is missing or a Git LFS pointer; skipping volume auto-sync. Ensure `git lfs pull` ran during build.")
+        return
+    if not _is_valid_sqlite_file(target):
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(bundled, target)
+        print(f"[SR-OS] Seeded persistent volume DB from {bundled} -> {target}")
+        return
+
+    con = sqlite3.connect(str(target), timeout=30)
+    try:
+        con.execute("ATTACH DATABASE ? AS src_bundle", (str(bundled),))
+        dst_rels = con.execute("SELECT COUNT(*) FROM main.hlg_relations").fetchone()[0]
+        src_rels = con.execute("SELECT COUNT(*) FROM src_bundle.hlg_relations").fetchone()[0]
+        dst_docs = con.execute("SELECT COUNT(*) FROM main.documents").fetchone()[0]
+        src_docs = con.execute("SELECT COUNT(*) FROM src_bundle.documents").fetchone()[0]
+        dst_tracks = con.execute("SELECT COUNT(*) FROM main.tracks").fetchone()[0]
+        src_tracks = con.execute("SELECT COUNT(*) FROM src_bundle.tracks").fetchone()[0]
+
+        if src_rels <= dst_rels and src_docs <= dst_docs and src_tracks <= dst_tracks:
+            return
+
+        print(f"[SR-OS] Auto-syncing newer bundled DB ({src_docs} docs / {src_rels} rels) into persistent volume ({dst_docs} docs / {dst_rels} rels)...")
+        with con:
+            for tbl in (
+                "domains",
+                "tracks",
+                "stages",
+                "topics",
+                "hypotheses",
+                "conflicts",
+                "cross_links",
+                "scenarios_and_proposals",
+                "organizations_and_players",
+                "documents",
+                "hlg_nodes",
+                "hlg_relations",
+                "info_sources",
+            ):
+                dst_cols = {r[1] for r in con.execute(f"PRAGMA main.table_info({tbl})").fetchall()}
+                src_cols = [r[1] for r in con.execute(f"PRAGMA src_bundle.table_info({tbl})").fetchall()]
+                common = [c for c in src_cols if c in dst_cols]
+                if not common:
+                    continue
+                col_list = ", ".join(common)
+                con.execute(f"INSERT OR IGNORE INTO main.{tbl} ({col_list}) SELECT {col_list} FROM src_bundle.{tbl}")
+
+            # Refresh conclusion_blocks evidence links for newly enriched H60- / A997- edges without overwriting manual edits (version_no > 1)
+            dst_cb_cols = {r[1] for r in con.execute("PRAGMA main.table_info(conclusion_blocks)").fetchall()}
+            src_cb_cols = [r[1] for r in con.execute("PRAGMA src_bundle.table_info(conclusion_blocks)").fetchall()]
+            cb_common = [c for c in src_cb_cols if c in dst_cb_cols]
+            if cb_common:
+                cb_list = ", ".join(cb_common)
+                con.execute(f"INSERT OR IGNORE INTO main.conclusion_blocks ({cb_list}) SELECT {cb_list} FROM src_bundle.conclusion_blocks")
+            con.execute(
+                """
+                UPDATE main.conclusion_blocks
+                SET source_rel_ids_json = (SELECT s.source_rel_ids_json FROM src_bundle.conclusion_blocks s WHERE s.block_id = main.conclusion_blocks.block_id),
+                    support_rel_ids_json = (SELECT s.support_rel_ids_json FROM src_bundle.conclusion_blocks s WHERE s.block_id = main.conclusion_blocks.block_id),
+                    challenge_rel_ids_json = (SELECT s.challenge_rel_ids_json FROM src_bundle.conclusion_blocks s WHERE s.block_id = main.conclusion_blocks.block_id)
+                WHERE version_no = 1
+                  AND EXISTS (SELECT 1 FROM src_bundle.conclusion_blocks s WHERE s.block_id = main.conclusion_blocks.block_id)
+                """
+            )
+            con.execute(
+                """
+                UPDATE main.organizations_and_players
+                SET doc_count = MAX(doc_count, (SELECT COUNT(*) FROM main.documents d WHERE d.entity_id = main.organizations_and_players.entity_id)),
+                    relation_count = MAX(relation_count, (SELECT COUNT(*) FROM main.hlg_relations r WHERE r.entity_id = main.organizations_and_players.entity_id AND r.status='active'))
+                """
+            )
+            if con.execute("SELECT 1 FROM main.sqlite_master WHERE type='table' AND name='documents_fts'").fetchone():
+                con.execute("DELETE FROM main.documents_fts")
+                con.execute(
+                    "INSERT INTO main.documents_fts (doc_id, title, excerpt, full_text) SELECT doc_id, COALESCE(title,''), COALESCE(excerpt,''), COALESCE(full_text,'') FROM main.documents"
+                )
+        new_docs = con.execute("SELECT COUNT(*) FROM main.documents").fetchone()[0]
+        new_rels = con.execute("SELECT COUNT(*) FROM main.hlg_relations").fetchone()[0]
+        print(f"[SR-OS] Volume auto-sync complete: {new_docs} docs / {new_rels} rels (online decisions preserved).")
+    except Exception as exc:
+        print(f"[SR-OS] WARNING: volume auto-sync failed (continuing with existing volume DB): {exc}")
+    finally:
+        try:
+            con.execute("DETACH DATABASE src_bundle")
+        except Exception:
+            pass
+        con.close()
+
+
 def resolve_runtime_db_path(explicit_path: pathlib.Path | str | None = None) -> pathlib.Path:
-    """Resolve DB path; when SROS_DB_PATH points to a fresh cloud persistent volume, auto-seed from bundled DB."""
+    """Resolve DB path; seed fresh cloud persistent volume and auto-sync newer bundled HLG corpus into existing volume."""
     if explicit_path is not None and pathlib.Path(explicit_path) != DEFAULT_DB_PATH:
         return pathlib.Path(explicit_path)
     env_path = (os.getenv("SROS_DB_PATH") or "").strip()
     if env_path:
         target = pathlib.Path(env_path)
-        if not target.exists() and DEFAULT_DB_PATH.exists():
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(DEFAULT_DB_PATH, target)
+        if not target.exists():
+            if _is_valid_sqlite_file(DEFAULT_DB_PATH):
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(DEFAULT_DB_PATH, target)
+        elif target.resolve() != DEFAULT_DB_PATH.resolve():
+            _auto_sync_bundled_db_into_volume(DEFAULT_DB_PATH, target)
         return target
     return DEFAULT_DB_PATH
 
