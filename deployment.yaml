@@ -1,0 +1,25 @@
+version: 1
+template: compose-backup
+
+compose:
+  project_name: strategic-research-os
+  files:
+    - compose.source-system.yaml
+    - /root/work/strategic-research-os-deploy/compose.production.yaml
+  env_file: /root/work/strategic-research-os-deploy/.env
+  services: [sros]
+  build_services: [sros]
+  image: strategic-research-os
+  image_tag_variable: SROS_IMAGE_TAG
+
+backup:
+  source_directory: /root/data/strategic-research-os
+  destination: /root/backups/strategic-research-os
+  paths: [.]
+  stop_services: [sros]
+  keep: 10
+
+health:
+  service: sros
+  url: http://127.0.0.1:8767/api/v4/health
+  timeout_seconds: 180
